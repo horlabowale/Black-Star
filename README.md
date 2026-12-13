@@ -1,4 +1,4 @@
-# Waheed Olabowale Olatunji
+# Waheed Olatunji
 
 ### Governance, Risk and Compliance Analyst
 **Information Security Governance | Risk Management | Compliance Assurance**
