@@ -79,8 +79,8 @@ December 2024
 
 ## Education and Certifications
 
-- Cybersecurity Analyst Program, GRC Specialization — Halisans (Completed [Month Year])
-- ISC2 Certified in Cybersecurity (CC) — [Month Year]
+- Cybersecurity Analyst Program, GRC Specialization — Halisans (Completed [March 2026])
+- ISC2 Certified in Cybersecurity (CC) — [Alison 2026]
 - [Degree or qualification — institution]
 
 ## Connect With Me
